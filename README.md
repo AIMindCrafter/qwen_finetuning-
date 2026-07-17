@@ -17,7 +17,8 @@ An elegant, end-to-end web application that transcribes handwritten or printed m
 ---
 
 
-![Uploading projects_image (Edit).png…]()
+<img width="1827" height="937" alt="projects_image (Edit)" src="https://github.com/user-attachments/assets/03a188ef-153e-4c88-be7d-c5790a9f66e2" />
+
 
 
 ## 🛠️ System Architecture
