@@ -16,6 +16,10 @@ An elegant, end-to-end web application that transcribes handwritten or printed m
 
 ---
 
+
+![Uploading projects_image (Edit).png…]()
+
+
 ## 🛠️ System Architecture
 
 ```
