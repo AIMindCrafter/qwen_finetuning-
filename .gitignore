@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+
+# ─── Large model weights ────────────────────────────────────────────────────
+# Store model weights on Hugging Face Hub or use git-lfs instead.
+*.safetensors
+*.bin
+*.gguf
+*.ggml
+
+# ─── Large archive / zip files ──────────────────────────────────────────────
+*.zip
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+fastapi.log
+*.log
+
+# ─── Local model cache ──────────────────────────────────────────────────────
+qwen_model_merged/
+.cache/

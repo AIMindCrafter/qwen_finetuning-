@@ -1,0 +1,17 @@
+# Backend Dependencies
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.6
+requests>=2.31.0
+python-dotenv>=1.0.0
+google-generativeai>=0.3.0
+Pillow>=10.0.0
+
+# Deep Learning / Local Model Dependencies (Optional for API fallback mode but required for full local running)
+torch>=2.0.0
+transformers>=4.36.0
+peft>=0.7.0
+accelerate>=0.25.0
+
+# Frontend Dependencies
+streamlit>=1.25.0
